@@ -2,7 +2,7 @@
 
 QuasiP is a MATLAB toolbox built on [COCO](https://sourceforge.net/projects/cocotools/) for computing and continuing periodic and quasi-periodic solutions of nonlinear ordinary differential equations. It supports first- and second-order systems, including autonomous systems and systems under periodic or quasi-periodic excitation.
 
-A response with $d$ base frequencies is represented by a $d$-dimensional invariant torus. The excitation prescribes $e$ of those frequencies ($0\leq e\leq d$), and QuasiP solves for the remaining $d-e$ frequencies together with the torus. The same framework covers periodic solutions with $d=1$ and tori with more than two base frequencies.
+A response with $d$ base frequencies is represented by a $d$-dimensional invariant torus. The excitation prescribes $e$ of those frequencies ($0\leq e\leq d$), and QuasiP solves for the remaining $d-e$ frequencies together with the torus. The same framework covers periodic solutions with $d=1$ and tori with more than two base frequencies. Detailed documentation can be found at
 
 ## Capabilities
 
@@ -47,7 +47,7 @@ Run each example from its own directory. COCO normally stores results under `dat
 
 ## Documentation and references
 
-The toolbox manuscript, *QuasiP: A COCO-Based Toolbox for Continuation of Quasi-periodic Solutions in Nonlinear ODEs* by Junqing Wu, Jun Jiang, and Mingwu Li, describes the problem formulation, numerical methods, implementation, and examples. See Sections 2–4 for the formulation and toolbox structure and Section 5 for the numerical examples.
+The toolbox manuscript, *QuasiP: A COCO-Based Toolbox for Continuation of Quasi-periodic Solutions in Nonlinear ODEs* by Junqing Wu, Jun Jiang, and Mingwu Li, describes the problem formulation, numerical methods, implementation, and examples. The preprint is available at https://arxiv.org/pdf/2612.47197 . See Sections 2–4 for the formulation and toolbox structure and Section 5 for the numerical examples.
 
 - Junqing Wu, Ling Hong, Mingwu Li, and Jun Jiang. *General multi-steps variable-coefficient formulation for computing quasi-periodic solutions with multiple base frequencies*. **Acta Mechanica Sinica**, 42, 425381 (2026).
 - Junqing Wu, Ling Hong, Mingwu Li, and Jun Jiang. *Parallelized computation of quasi-periodic solutions for finite element problems: A Fourier series expansion-based shooting method*. **Mechanical Systems and Signal Processing**, 259, 114779 (2026). 
